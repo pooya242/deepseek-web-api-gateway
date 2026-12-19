@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+cookies/
+*.pem
+*.key
+__pycache__/
+venv/
+*.log
+data/
